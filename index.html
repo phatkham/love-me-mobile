@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Love Me — มือถือ</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Love Me — ส่งให้แฟนบนมือถือ</h1>
+    <div class="subtitle">ออกแบบมาให้เปิดบนมือถือ — กรอกชื่อและข้อความ แล้วส่งลิงก์</div>
+
+    <div class="phone-preview">
+      <div class="heart-wrap">
+        <div class="heart" aria-hidden="true"><span></span></div>
+      </div>
+      <div style="width:100%">
+        <form id="loveForm">
+          <input id="fromName" type="text" placeholder="ชื่อของคุณ (เช่น: แน็ค)" value="">
+          <input id="toName" type="text" placeholder="ส่งถึงใคร (เช่น: แอม)" value="">
+          <textarea id="message" placeholder="เขียนข้อความสั้นๆ ให้คนที่คุณชอบ...">ชอบนะ ❤</textarea>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" id="shareBtn">สร้าง & แชร์</button>
+            <button type="button" class="btn btn-ghost" id="previewBtn">ดูตัวอย่าง</button>
+          </div>
+        </form>
+      </div>
+      <div id="resultArea" style="width:100%"></div>
+    </div>
+
+    <div class="small">วิธีใช้: กรอกชื่อ แล้วกด "สร้าง & แชร์" (บนมือถือระบบจะเสนอให้แชร์หรือคัดลอกลิงก์)</div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
